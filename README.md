@@ -1,3 +1,6 @@
+<img src="assets/preview.png" alt="foto do começo da pagina" />
+
+
 # Quiz Primeira Venda na Shopify
 
 Landing page interativa em formato de quiz para um curso conceitual sobre como vender na Shopify, criada como projeto de portfólio de e-commerce e front-end.
